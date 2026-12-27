@@ -1,0 +1,36 @@
+CRONOPOL  |  Projeto C# para Windows
+
+O executável distribuído não precisa destes arquivos. Extraia este ZIP
+em uma pasta de trabalho gravável apenas se quiser estudar, testar ou
+recompilar. O projeto usa C# 5, .NET Framework 4.x, System.Drawing e
+Windows Forms. A imagem vem de um buffer de 480 por 270 pixels ampliado
+por GDI. A simulação usa passos fixos de 1/60 s. O áudio é sintetizado
+em PCM mono e enviado a waveOut. Os controles usam teclado e XInput.
+
+Para compilar em Windows de 64 bits, use PowerShell nesta pasta.
+
+  .\build.ps1
+  .\build.ps1 -First
+  .\build.ps1 -Test
+
+A primeira opção cria Cronopol.exe com toda a campanha. A segunda
+compila apenas a etapa inicial no mesmo nome. A última cria Verify.exe
+e executa os testes com entradas simuladas, imagens PNG e salvamento
+de teste local. A verificação extra .\Verify.exe --window inicia por
+poucos segundos uma janela de teste invisível, sem áudio nem progresso
+do usuário. A compilação não precisa de rede ou gerenciador de pacotes.
+
+Desktop.cs e Audio.cs implementam a janela, a entrada e o sintetizador.
+Pixels.cs, Art.cs, Characters.cs, Scenery.cs e Landscapes.cs fazem a arte.
+Game.cs controla o fluxo, o arquivo local e os poderes. World.cs contém
+os tipos Player, Enemy, Boss, Level e PowerSystem. Action.cs e Bosses.cs
+tratam o combate e as colisões. Eras.cs descreve os mapas e os puzzles
+adicionais. UI.cs, Display.cs e Extras.cs cuidam das telas, dos extras e
+dos finais. First.cs isola a edição de duas etapas. O ícone é desenhado
+em Verify.cs. Não há recursos externos de arte ou música.
+
+Os testes cobrem a travessia dos oito mapas na dificuldade padrão,
+as fases dos chefes, a retomada nas âncoras, as habilidades, o sinal
+PCM, o arquivo de progresso, as três escolhas finais e minijogos.
+Eles não substituem testes de dispositivos XInput, telas sensíveis ao
+toque ou reprodução com cada driver de áudio.

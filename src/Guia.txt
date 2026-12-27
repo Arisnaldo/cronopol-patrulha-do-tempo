@@ -1,0 +1,134 @@
+CRONOPOL  |  PATRULHA DO TEMPO
+Guia de campo da Delegacia do Tempo Zero
+Windows 10 e 11  •  Edição para computador  •  Português do Brasil
+
+INÍCIO RÁPIDO
+
+Abra Cronopol.exe. O jogo usa o .NET Framework do Windows. Não exige
+instalador, conexão, navegador, arquivos de arte nem pacotes de áudio.
+O arquivo Cronopol-Etapa1.exe é uma edição separada, só até Paris.
+A edição ampliada inclui o prólogo e Paris. Basta usar Cronopol.exe.
+
+Escolha Iniciar patrulha com Enter. Avance os balões com Enter ou pule
+a conversa com Esc. No cenário, ande para a direita. Segure J mirando
+na direção do alvo. A cronopistola ajusta a altura e usa algemas.
+Siga o losango vermelho e aperte E perto dele. No fim da missão, fique
+junto do relógio luminoso e pressione E para entrar no portal.
+
+O QUE TIC DEVERIA TER EXPLICADO ANTES DE LIGAR A KOMBI
+
+A e D ou setas   Andar e virar para o alvo.
+Espaço ou W      Pular. Segure para ganhar altura e distância.
+S + Espaço       Descer de uma plataforma suspensa.
+J ou mouse       Segurar para disparar algemas temporais.
+E                Conversar, usar dispositivos e restaurar fendas.
+F                Beber café quântico. Recupera até quatro pontos de vida.
+Q                Parar o tempo. Toque outra vez para retomar.
+K ou Shift       Piscada para a frente, inclusive no ar.
+R                Rebobinar até cinco segundos e recuperar dano recente.
+X                Marcar a posição. Pressione de novo para voltar.
+C                Ligar ou desligar a câmera lenta.
+V                Criar um Eco dos últimos cinco segundos.
+B                Usar o gadget selecionado.
+Tab              Alternar entre os gadgets comprados.
+Esc              Pausar, voltar ou pular um diálogo.
+Enter            Confirmar uma escolha ou avançar um diálogo.
+F11              Alternar entre janela e tela cheia.
+
+CONTROLE E ACESSIBILIDADE
+
+Em um controle XInput, use o analógico esquerdo ou o direcional.
+A pula e confirma, X ou RT dispara, Y interage, LB para o tempo, RB
+teleporta e LT rebobina. B cria o Eco em campo e volta nos menus.
+Clique no analógico esquerdo para o café e no direito para a âncora.
+View ativa a câmera lenta e Menu pausa. Segure o direcional para baixo
+e aperte X para usar o gadget ou Y para trocar de gadget.
+
+Em Opções, escolha Tranquilo, Inspetor ou Veterano. Há ajustes de som,
+contraste de cores, flashes, legendas de efeitos e teclas. No menu de
+remapeamento, selecione uma ação, pressione Enter e depois a nova tecla.
+Esc cancela. As setas e as teclas de menu permanecem reservadas.
+
+A opção de toque exibe botões durante a partida em telas do Windows.
+Recomenda-se manter um teclado à mão para menus e minijogos. Não há
+aplicativo de celular nesta edição.
+
+TEMPO, COMBATE E PROGRESSO
+
+• A barra ciano representa a energia. Ela volta aos poucos e ganha
+  carga com as capturas. A barra amarela com ! mostra a instabilidade.
+  Acima de 66, ataques e XP rendem mais. Surgem caçadores e cópias.
+  Chegar a 100 trava Cae por um breve instante.
+• Durante a parada, salte sobre tiros inimigos e empurre oponentes
+  comuns. Uma caixa dourada em Paris vale fragmentos se for deslocada
+  até a placa com o tempo parado.
+• Perto de uma ponte quebrada ou de um Ceifador, R dá prioridade ao
+  reparo ou à exposição do ponto fraco. Nesses casos você conserva
+  a posição. A âncora de X dura apenas durante a missão.
+• Relógios de poste são Âncoras Temporais. Restauram vida, energia e
+  café, e gravam o ponto de retorno da campanha. Continuar retoma
+  a última âncora ou o início da fase. Volte ao mapa para repetir casos.
+• A Kombi reúne loja, habilidades, diário, mapa, modo foto e passatempos.
+  O nível máximo é 30. Cada nível rende um ponto. Pausa prolonga o
+  congelamento, Espaço melhora a Piscada e Tecnologia libera hacking.
+• O portal de cada arena abre depois da captura do chefe. Se a entrada
+  da arena estiver bloqueada, confira a fenda vermelha e o tenente.
+• As notas de C a S levam em conta o tempo, os danos, a variedade de
+  poderes, as capturas e o resgate secundário. Procure o objeto dourado
+  de cada aliado para preservar a integridade da linha do tempo.
+• Contra o Tempo guarda três resultados por etapa. O desafio do dia
+  escolhe uma fase liberada, muda a dificuldade e traz dois adversários
+  extras. Uma corrida exige uma travessia contínua.
+• Em Modo Foto, troque de época com as setas e use Enter para salvar
+  a Kombi em PNG. As fotos ficam em %LOCALAPPDATA%\Cronopol\Fotos.
+• O progresso fica em %LOCALAPPDATA%\Cronopol\patrulha.sav, com cópia
+  anterior em .bak. Se a gravação falhar, o jogo continua em memória.
+  A Etapa 1 usa um arquivo .etapa1 separado. Na primeira abertura,
+  sem campanha própria, a edição ampliada procura esse progresso.
+
+ROTEIRO DAS ETAPAS  |  CONTÉM DICAS DE PUZZLES E CHEFES
+
+00   DELEGACIA DO TEMPO ZERO  •  2891
+Treino de captura, parada do laser, salto, barreira de Piscada e
+reconstrução da ponte. Restaure a fenda e alcance a sala do Núcleo.
+A perseguição segue para Paris.
+
+01   PARIS  •  1906
+Santos Dumont espera a hélice no alto dos telhados. Passe pela parede
+com K, pelo laser com Q e pela ponte com R. Use a janela de alerta do
+Barão Mecânico ou pare o tempo para atingir o escudo. Próxima parada,
+a cidade perdida da Amazônia.
+
+02   AMAZÔNIA  •  1542
+Pressione E perto do broto, suba pelas raízes e procure as sementes.
+As plataformas roxas escondem passagens para salas de cristais nas
+eras 2, 4 e 6. Desacelere a Onça-Máquina com C. O sinal aponta para
+as obras da Grande Pirâmide.
+
+03   EGITO  •  2560 a.C.
+Ative o relógio de sol com E. Enquanto a gravidade estiver reduzida,
+segure o pulo e acione o espelho lá em cima com E. Ataque o Faraó
+Ciborgue no ar. A próxima ocorrência está sob o gelo.
+
+04   ERA GLACIAL  •  20.000 a.C.
+O gelo cede sob os pés. Recupere as pontes com R e use o mesmo poder
+perto do Mamute para abrir a armadura. Q rompe a pausa de Frost.
+Prepare o capacete para a Lua.
+
+05   LUA  •  20 de julho de 1969
+Segure o pulo na gravidade baixa. Reponha o oxigênio nos cilindros.
+Desative a base em E. O Eco desliga a defesa da Sentinela. O rádio
+intercepta uma transmissão de Marte.
+
+06   MARTE  •  2347
+Use duas Piscadas seguidas nas paredes próximas. Suba pelos trilhos
+em zigue-zague e volte à esquerda até o terminal superior. Aperte E.
+Contra Valquíria, use Q dentro da pausa dela. Próximo destino, Nexus.
+
+07   NEXUS  •  Fim do Tempo
+Fique dois segundos na placa A. Vá logo à B e pressione V. Espere
+o Eco repetir a passagem por A com Cae ainda em B. Contra Vortex Zero,
+alterne Eco e parada do tempo. Após a avaliação, escolha um dos três
+desfechos. A integridade muda o epílogo. Para ver outra escolha,
+repita Nexus no mapa. Modo Paradoxo reinicia a campanha com as
+melhorias, inimigos mais resistentes e novas chuvas de projéteis.
