@@ -6,7 +6,7 @@ Em 2891, a Delegacia do Tempo Zero chama o inspetor aposentado Caetano Vortex de
 
 ## Jogar no Windows
 
-[Baixe o executável da campanha](../../raw/refs/heads/main/Cronopol.exe), abra **Cronopol.exe** e pressione **Enter** em **Iniciar patrulha**. O jogo roda offline com o .NET Framework do Windows. As âncoras salvam seu progresso automaticamente.
+[Baixe o executável da campanha](https://github.com/Arisnaldo/cronopol-patrulha-do-tempo/raw/refs/heads/main/Cronopol.exe), abra **Cronopol.exe** e pressione **Enter** em **Iniciar patrulha**. O jogo roda offline com o .NET Framework do Windows. As âncoras salvam seu progresso automaticamente.
 
 ## Por dentro da patrulha
 
@@ -43,3 +43,4 @@ A arte, a fonte pixelada e o áudio são gerados em C#. Em um Windows de 64 bits
 ```
 
 A compilação gera **src/Cronopol.exe**. A suíte percorre as oito etapas com comandos simulados e verifica chefes, salvamento, poderes e finais. Consulte as [notas do código-fonte](src/LEIA-ME.txt) para localizar cada sistema.
+
